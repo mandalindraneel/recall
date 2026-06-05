@@ -1,0 +1,167 @@
+PROPRIETARY SOFTWARE LICENSE AGREEMENT
+
+Software: Recall
+Copyright © 2026 Indraneel Mandal. All Rights Reserved.
+
+IMPORTANT — READ CAREFULLY. This Proprietary Software License Agreement (this "Agreement") is a legally binding agreement between you ("You," "Your," or the "Licensee"), whether acting as an individual or on behalf of a single legal entity, and Indraneel Mandal ("Licensor," "Author," or the "Owner"), the sole and exclusive owner of the software application known as "Recall," including without limitation its source code, object code, scripts, markup, stylesheets, architecture, algorithms, data structures, user interface, visual design, look and feel, text, images, icons, audio, sample data, and all accompanying documentation (collectively, the "Software"). By accessing, downloading, copying, cloning, installing, viewing, compiling, executing, deploying, or otherwise using or interacting with the Software in whole or in part, You acknowledge that You have read, understood, and agree to be bound by this Agreement. If You do not agree to every term of this Agreement, You are not authorized to and must not access, use, copy, retain, or distribute the Software in any manner, and You must immediately and permanently delete and destroy all copies of the Software in Your possession, custody, or control.
+
+
+1. DEFINITIONS
+
+1.1 "Software" has the meaning set forth in the preamble above and includes any portion, component, module, file, or fragment thereof, and any copy, whether in whole or in part, in any form or medium.
+
+1.2 "Source Code" means the human-readable form of the Software, including all source files, configuration, comments, build instructions, and related materials from which the Software is or may be derived or compiled.
+
+1.3 "Object Code" means the machine-executable or interpreter-ready form of the Software, including any compiled, transpiled, bundled, minified, or otherwise processed form.
+
+1.4 "Documentation" means any user guides, technical specifications, readme files, inline annotations, or other materials describing the Software, in any form.
+
+1.5 "Use" means to access, view, load, install, execute, run, copy, store, host, deploy, transmit, or otherwise make any functional or non-functional use of the Software.
+
+1.6 "Derivative Work" means any work that is based upon, derived from, incorporates, adapts, translates, transforms, modifies, or extends the Software or any portion thereof, in any form.
+
+1.7 "Intellectual Property Rights" means all intellectual property and proprietary rights throughout the world, whether registered or unregistered, including all copyrights, moral rights, trademarks, trade names, service marks, trade dress, trade secrets, know-how, database rights, design rights, patents, patent applications, and any other proprietary rights, together with all applications, registrations, renewals, and extensions thereof.
+
+1.8 "Confidential Information" means the Source Code, the design and architecture of the Software, any non-public algorithms, methods, techniques, and any other information disclosed by or embodied in the Software that is not generally known to the public.
+
+
+2. OWNERSHIP AND RESERVATION OF RIGHTS
+
+2.1 The Software is licensed, not sold. No title to or ownership of the Software is transferred to You under this Agreement or by any act contemplated hereby.
+
+2.2 The Software is the proprietary and confidential property of the Licensor and is protected by copyright laws and international copyright treaties, as well as other intellectual property laws and treaties. All right, title, and interest in and to the Software, and all Intellectual Property Rights therein, are and shall remain the sole and exclusive property of the Licensor.
+
+2.3 ALL RIGHTS NOT EXPRESSLY AND UNAMBIGUOUSLY GRANTED TO YOU IN A SEPARATE SIGNED WRITING BY THE LICENSOR ARE EXPRESSLY RESERVED BY THE LICENSOR. This Agreement does not grant You any rights by implication, estoppel, exhaustion, or otherwise.
+
+
+3. NO LICENSE GRANTED; SCOPE OF PERMITTED USE
+
+3.1 This Agreement grants You no license, right, privilege, or permission of any kind to Use the Software for any purpose, whether personal, educational, evaluative, internal, or commercial, except to the extent, if any, that the Licensor has expressly granted such rights to You in a prior, separate written instrument signed by the Licensor.
+
+3.2 In the absence of such express written permission from the Licensor, any access to, possession of, or interaction with the Software is unauthorized, and You must refrain from all Use of the Software.
+
+3.3 The Licensor is under no obligation to grant any permission, to provide the Software, or to provide any support, maintenance, updates, or services with respect to the Software.
+
+
+4. RESTRICTIONS
+
+Without limiting Section 3, and regardless of whether any limited permission has been granted, You shall not, and shall not permit, assist, encourage, or enable any third party to:
+
+(a) copy, reproduce, capture, screenshot, transcribe, or otherwise duplicate the Software or any portion thereof, except for a single backup copy expressly authorized by the Licensor in writing;
+
+(b) modify, adapt, alter, translate, port, or create any Derivative Work based on the Software or any portion thereof;
+
+(c) distribute, publish, post, mirror, upload, share, transfer, assign, rent, lease, lend, sell, resell, offer for sale, sublicense, syndicate, or otherwise make the Software available to any third party, whether or not for a fee, and whether or not via a public or private repository, marketplace, network, or service;
+
+(d) reverse engineer, decompile, disassemble, decrypt, extract, or otherwise attempt to derive or reconstruct the Source Code, underlying ideas, algorithms, structure, or organization of the Software, except and only to the precise extent that such activity cannot be prohibited under applicable mandatory law and only after providing the Licensor prior written notice;
+
+(e) remove, obscure, alter, deface, or fail to reproduce any copyright, trademark, attribution, proprietary, or other notice contained in or affixed to the Software;
+
+(f) use the name "Recall," the Licensor's name, or any trademark, logo, trade name, or trade dress of the Licensor, whether registered or unregistered, in any manner, including for endorsement, attribution, advertising, or publicity, without the Licensor's prior written consent;
+
+(g) use the Software, in whole or in part, to design, develop, train, improve, market, or operate any product, service, model, or system that competes with or is substantially similar to the Software;
+
+(h) host, operate, or make the Software available as a hosted, software-as-a-service, application-service-provider, time-sharing, or service-bureau offering, or otherwise use the Software to provide services to any third party;
+
+(i) circumvent, disable, bypass, or interfere with any license, security, authentication, usage-control, or technical protection mechanism contained in or applicable to the Software;
+
+(j) use the Software in any manner that violates any applicable law, regulation, or third-party right, or for any unlawful, infringing, harmful, deceptive, or fraudulent purpose;
+
+(k) use, ingest, or process the Software, the Source Code, or any portion thereof as training data, input, or reference material for the development, training, fine-tuning, evaluation, or grounding of any artificial intelligence, machine learning, or automated generation system or model; or
+
+(l) publicly display, publicly perform, demonstrate, or communicate the Software to the public by any means.
+
+
+5. CONFIDENTIALITY AND TRADE SECRETS
+
+5.1 The Software, and in particular the Source Code and the design, structure, and organization of the Software, constitute valuable trade secrets and Confidential Information of the Licensor.
+
+5.2 You shall (a) hold the Confidential Information in strict confidence; (b) use at least the same degree of care to protect it as You use to protect Your own confidential information of like importance, but in no event less than a reasonable degree of care; (c) not disclose, publish, or disseminate any Confidential Information to any third party; and (d) not use any Confidential Information except as expressly permitted in writing by the Licensor.
+
+5.3 These confidentiality obligations are perpetual and survive any termination or expiration of this Agreement, and apply notwithstanding any inadvertent disclosure or access.
+
+
+6. FEEDBACK
+
+If You provide the Licensor with any suggestions, comments, ideas, improvements, or other feedback relating to the Software ("Feedback"), You hereby irrevocably and unconditionally assign to the Licensor all right, title, and interest in and to such Feedback, and the Licensor shall be free to use, exploit, and incorporate such Feedback for any purpose, without restriction, attribution, or compensation to You.
+
+
+7. DISCLAIMER OF WARRANTIES
+
+7.1 THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE," WITH ALL FAULTS AND DEFECTS, AND WITHOUT WARRANTY OF ANY KIND. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR EXPRESSLY DISCLAIMS ALL WARRANTIES, REPRESENTATIONS, AND CONDITIONS OF ANY KIND, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE, INCLUDING BUT NOT LIMITED TO THE IMPLIED WARRANTIES AND CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, ACCURACY, QUIET ENJOYMENT, AND NON-INFRINGEMENT, AND ANY WARRANTIES ARISING OUT OF COURSE OF DEALING, USAGE, OR TRADE PRACTICE.
+
+7.2 THE LICENSOR DOES NOT WARRANT THAT THE SOFTWARE WILL MEET YOUR REQUIREMENTS, OPERATE WITHOUT INTERRUPTION, BE TIMELY, SECURE, OR ERROR-FREE, OR THAT ANY DEFECT WILL BE CORRECTED. YOU ASSUME THE ENTIRE RISK AS TO THE QUALITY, PERFORMANCE, AND RESULTS OBTAINED FROM ANY USE OF THE SOFTWARE.
+
+7.3 SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OF CERTAIN WARRANTIES, SO SOME OF THE ABOVE EXCLUSIONS MAY NOT APPLY TO YOU; IN SUCH CASE, ANY IMPLIED WARRANTY IS LIMITED IN DURATION AND SCOPE TO THE MINIMUM PERMITTED BY APPLICABLE LAW.
+
+
+8. LIMITATION OF LIABILITY
+
+8.1 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, PUNITIVE, OR CONSEQUENTIAL DAMAGES, OR FOR ANY LOSS OF PROFITS, REVENUE, GOODWILL, USE, DATA, OR OTHER INTANGIBLE LOSSES, ARISING OUT OF OR IN CONNECTION WITH THIS AGREEMENT OR THE SOFTWARE OR THE USE OF OR INABILITY TO USE THE SOFTWARE, WHETHER BASED ON CONTRACT, TORT (INCLUDING NEGLIGENCE), STRICT LIABILITY, OR ANY OTHER LEGAL OR EQUITABLE THEORY, AND WHETHER OR NOT THE LICENSOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+8.2 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE AGGREGATE TOTAL LIABILITY OF THE LICENSOR ARISING OUT OF OR RELATED TO THIS AGREEMENT OR THE SOFTWARE SHALL NOT EXCEED THE GREATER OF (A) THE TOTAL AMOUNT, IF ANY, ACTUALLY PAID BY YOU TO THE LICENSOR FOR THE SOFTWARE, OR (B) ONE U.S. DOLLAR (US $1.00).
+
+8.3 THE LIMITATIONS AND EXCLUSIONS IN THIS SECTION 8 APPLY NOTWITHSTANDING THE FAILURE OF THE ESSENTIAL PURPOSE OF ANY LIMITED REMEDY AND CONSTITUTE A FUNDAMENTAL BASIS OF THE BARGAIN BETWEEN THE PARTIES.
+
+
+9. INDEMNIFICATION
+
+You shall defend, indemnify, and hold harmless the Licensor and the Licensor's affiliates, successors, and assigns from and against any and all claims, demands, actions, suits, proceedings, liabilities, damages, losses, judgments, fines, penalties, costs, and expenses (including reasonable attorneys' fees) arising out of or related to (a) Your access to or Use of the Software; (b) Your breach or alleged breach of this Agreement; or (c) Your violation of any applicable law or any right of any third party.
+
+
+10. TERM AND TERMINATION
+
+10.1 This Agreement is effective upon Your first access to or Use of the Software and shall continue until terminated.
+
+10.2 This Agreement, and any rights or permissions that may have been granted to You, terminate automatically and immediately, without notice, upon any breach by You of any term of this Agreement. The Licensor may also terminate this Agreement at any time, with or without cause, upon notice to You.
+
+10.3 Upon any termination or expiration of this Agreement, You shall immediately cease all Use of the Software and shall permanently delete and destroy all copies of the Software in Your possession, custody, or control, and, upon request, certify such destruction in writing to the Licensor.
+
+10.4 The provisions of this Agreement that by their nature should survive termination shall survive, including Sections 1, 2, 4, 5, 6, 7, 8, 9, 10.3, 11, 12, 13, 14, 15, 16, 17, and 18.
+
+
+11. EQUITABLE RELIEF
+
+You acknowledge that any actual or threatened breach of Sections 2, 3, 4, or 5 may cause the Licensor irreparable harm for which monetary damages would be an inadequate remedy. Accordingly, the Licensor shall be entitled to seek injunctive and other equitable relief to prevent or restrain any such breach, without the necessity of posting a bond or other security, in addition to any other remedies available at law or in equity.
+
+
+12. GOVERNING LAW AND JURISDICTION
+
+12.1 This Agreement and any dispute or claim arising out of or in connection with it or its subject matter shall be governed by and construed in accordance with the laws in force in the country and the state, province, or territory in which the Licensor maintains the Licensor's principal place of residence at the time the dispute arises, without regard to its conflict-of-laws principles.
+
+12.2 The courts of competent jurisdiction located in the country and the state, province, or territory of the Licensor's principal place of residence shall have exclusive jurisdiction to settle any such dispute or claim, and You irrevocably submit to the personal jurisdiction of such courts and waive any objection to venue therein.
+
+12.3 The United Nations Convention on Contracts for the International Sale of Goods shall not apply to this Agreement.
+
+
+13. EXPORT COMPLIANCE
+
+You shall comply with all applicable export control and economic sanctions laws and regulations. You represent that You are not located in, under the control of, or a national or resident of any country or party subject to applicable embargoes or restrictions, and You shall not export, re-export, or transfer the Software in violation of any such laws or regulations.
+
+
+14. SEVERABILITY
+
+If any provision of this Agreement is held to be invalid, illegal, or unenforceable by a court of competent jurisdiction, such provision shall be modified to the minimum extent necessary to make it enforceable, or, if it cannot be so modified, severed, and the remaining provisions shall continue in full force and effect.
+
+
+15. NO WAIVER
+
+No failure or delay by the Licensor in exercising any right, power, or remedy under this Agreement shall operate as a waiver thereof, nor shall any single or partial exercise preclude any further exercise. Any waiver must be in writing and signed by the Licensor to be effective.
+
+
+16. ASSIGNMENT
+
+You may not assign, transfer, delegate, or sublicense this Agreement or any of Your rights or obligations hereunder, whether voluntarily, by operation of law, or otherwise, without the prior written consent of the Licensor, and any attempt to do so is void. The Licensor may freely assign or transfer this Agreement. This Agreement binds and benefits the parties and their permitted successors and assigns.
+
+
+17. ENTIRE AGREEMENT; AMENDMENT
+
+This Agreement constitutes the entire agreement between You and the Licensor concerning the Software and supersedes all prior or contemporaneous understandings, communications, and agreements, whether written or oral, relating to its subject matter. This Agreement may be amended only by a written instrument signed by the Licensor. In the event of a conflict between this Agreement and any other notice contained in the Software, this Agreement shall control unless the Licensor expressly provides otherwise in a signed writing.
+
+
+18. CONTACT AND PERMISSIONS
+
+All requests for permission, licensing inquiries, and notices under this Agreement must be directed in writing to the Licensor and copyright holder, Indraneel Mandal. No permission, license, or right shall be effective unless granted by the Licensor in a writing signed by the Licensor.
+
+
+Copyright © 2026 Indraneel Mandal. All Rights Reserved. Unauthorized copying, modification, distribution, public display, or use of this Software, via any medium, in whole or in part, is strictly prohibited.
